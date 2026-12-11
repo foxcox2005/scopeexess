@@ -1,0 +1,7 @@
+{
+  "name": "Scopus Search",
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  "postCreateCommand": "pip install -r requirements.txt",
+  "postAttachCommand": "streamlit run app.py --server.enableCORS false --server.enableXsrfProtection false",
+  "forwardPorts": [8501]
+}
